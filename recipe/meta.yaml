@@ -3,7 +3,7 @@
 
 package:
   name: r-uniqueatommat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f7024e73274e1e76a870ce5e26bd58f76e8f6df0aa9775c631b861d83f4f53d7
 
 build:
-  number: 1007
+  number: 1008
   rpaths:
     - lib/R/lib/
     - lib/
